@@ -23,9 +23,3 @@ python3 orcamento.py
 ## Demonstração
 ![Menu da calculadora](prints/menu.png)
 
-## O que aprendi
-- (3 pontos com as suas palavras, incluindo uma dificuldade real)
-
-## Próximos passos
-- Salvar os dados em arquivo
-- Reescrever com classes (projeto de POO)
